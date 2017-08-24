@@ -1,1 +1,1 @@
-<a>Welcome to the tutorial1 wiki!</a>
+<h2>Welcome to the tutorial1 wiki!</h2>
